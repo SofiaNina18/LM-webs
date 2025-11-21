@@ -1,0 +1,159 @@
+*
+
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header 
+{
+    background-color: #f988f9;
+    display: flex;
+    flex-direction: row; /* Coloca los elementos en una fila */
+    justify-content: space-between; 
+    align-items: center;
+    padding: 20px 60px;
+    
+}
+
+header > div > h1 
+{
+    background-color: #f988f9;
+    font-family: 'Bitcount Grid Double', monospace;
+    font-weight: 9000px;
+    font-size: 100px;
+    color: rgb(0, 0, 0);
+    margin: 0;
+}
+
+header p 
+{
+    background-color: #f988f9;
+    text-align: center;
+    margin: 0;
+    font-size: 1.2em;
+}
+
+header img
+{
+    width: 100px; 
+    height: 100px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+body
+{
+    background-color: rgb(243, 200, 232);
+    padding-bottom: 85px;
+}
+
+
+
+div img 
+{
+    width: 380px;
+    margin-top: 10px;
+    border-radius: 5%;
+}
+
+div h3 
+{
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+section
+{
+    display: flex;
+    column-gap: 80px;
+    justify-content: center;
+}
+
+div p
+{
+    margin-left: 10px;
+    margin-right: 10px;
+    
+}
+
+div div
+{ 
+    margin-top: 20px;
+    display: black;
+    border-top: solid 10px rgb(255, 147, 215);
+    border-right: dotted 1px rgb(255, 147, 215);
+    border-left: dotted 1px rgb(255, 147, 215);
+    border-bottom: dotted 1px rgb(255, 147, 215);
+    border-radius: 10px;
+    width: 200px; /*Ancho del recuadro*/
+    height: auto; 
+    margin-left: auto; /*Margen de texto izquierda*/
+    margin-right: auto; 
+    margin-top: 20px;
+}
+
+
+
+h2 
+{
+    text-align: center; /*Centrar el texto*/
+    font-size: 50px; /*Tamaño de la letra*/
+    color: rgb(0, 0, 0); 
+    position: relative; /*Posición relativa*/
+    left: auto; /*Izquierda automática*/
+    padding-bottom: 30px; /*Espacio inferior*/
+    margin-top: 30px; /*Margen superior*/
+}
+
+footer
+{
+    background-color: #000000; 
+    width: 100%;
+    text-align: center;
+    height: 60px;
+    margin-top: 5px;
+    position: fixed;
+    bottom: 0px;
+}
+
+footer a
+{
+    display:  inline-block;
+    margin-left:  5%;
+    margin-top: 20px;
+    position: relative;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+
+.categoriatartas > div, .categoriacupcakes > div, .categoriacakepop > div 
+{
+    background-color: white;
+    width: 400px;
+    text-align: center;
+    border-radius: 5%;
+    padding-bottom: 20px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.categoriatartas > div:hover, .categoriacupcakes > div:hover, .categoriacakepop > div:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); 
+}
+
+
+.categoriatartas img, .categoriacupcakes img, .categoriacakepop img {
+    width: 380px;
+    margin-top: 10px;
+    border-radius: 5%;
+    transition: transform 0.3s ease-in-out;
+    
+}
+
+.categoriatartas > div:hover img, .categoriacupcakes > div:hover img, .categoriacakepop > div:hover img {
+    transform: scale(1.02); }

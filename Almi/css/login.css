@@ -1,0 +1,87 @@
+h2
+{
+    color: black;
+    background-color: #efa2a2;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    height: 40px;
+    border-bottom: dashed 1 px black;
+    border-top: dashed 1px black;
+    text-align: center;
+    width: 100%;
+}
+
+main
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+#formulario 
+{
+    display: flex;
+    flex-direction: column;
+    border-bottom: 3px solid transparent;
+    border-image: linear-gradient(to right, #6a11cb, #2575fc);
+    border-image-slice: 1;
+    padding-bottom: 20px;
+    padding: 50px;
+    width: 600px;
+    height: 200px;
+    background: linear-gradient(-45deg, #ee7752, #e73e7e, #e73c7e, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradient-animation 15s ease infinite;
+    
+}
+
+@keyframes gradient-animation 
+{
+    0%
+    {
+        background-position: 0% 50%;
+
+    }
+    50%
+    {
+        background-position: 100% 50%;
+    }
+    100%
+    {
+        background-position: 0% 50%;
+    }
+}
+.parformulario
+{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.parformulario label
+{
+    flex-basis: 120px;
+    text-align: right;
+    padding-right: 15px; 
+}
+
+.parformulario input
+{
+    flex-grow: 1; /*le esta diciendo que se va a ventrar y van a tener el mismo tamaño*/
+
+}
+
+/*
+un formolulario regsite
+nombre
+2 apellidos
+direccion
+sexo
+fecha de nacimiento
+generos de juegos favortitos:
+el fondo de pedir tiene que tener una animacion
+*/

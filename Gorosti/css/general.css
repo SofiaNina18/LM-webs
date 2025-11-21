@@ -1,0 +1,148 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;/*para que el padding y margin se puedan ver*/
+}
+header
+{
+    text-align: center; /* alinea el texto centrado */
+    display: flex;  /* alinea horizontal */
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(45, 146, 1);
+
+}
+header img{
+    height: 300px;
+    width: 300px;
+}
+
+header > div > h1 
+{
+    font-size: 100px;
+}
+
+header p 
+{
+    text-align: center;
+    margin: 0;
+    font-size: 40px;
+}
+
+body
+{
+    background-color: rgb(146, 236, 128);
+    padding-bottom: 85px;
+}
+
+
+
+div img 
+{
+    width: 380px;
+    height: 300px;
+    margin-top: 10px;
+    border-radius: 5%;
+}
+
+div h3 
+{
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+section
+{
+    display: flex;
+    column-gap: 80px;
+    justify-content: center;
+}
+
+div p
+{
+    margin-left: 10px;
+    margin-right: 10px;
+    
+}
+
+div div
+{ 
+    margin-top: 20px;
+    display: black;
+    border-top: solid 10px rgb(146, 236, 128);
+    border-right: dotted 1px rgb(146, 236, 128);
+    border-left: dotted 1px rgb(146, 236, 128);
+    border-bottom: dotted 1px rgb(146, 236, 128);
+    border-radius: 10px;
+    width: 200px; /*Ancho del recuadro*/
+    height: auto; 
+    margin-left: auto; /*Margen de texto izquierda*/
+    margin-right: auto; 
+    margin-top: 20px;
+}
+
+
+
+h2 
+{
+    text-align: center; /*Centrar el texto*/
+    font-size: 50px; /*Tamaño de la letra*/
+    color: rgb(0, 0, 0); 
+    position: relative; /*Posición relativa*/
+    left: auto; /*Izquierda automática*/
+    padding-bottom: 30px; /*Espacio inferior*/
+    margin-top: 30px; /*Margen superior*/
+}
+
+footer
+{
+    background-color: #000000; 
+    width: 100%;
+    text-align: center;
+    height: 60px;
+    margin-top: 5px;
+    position: fixed;
+    bottom: 0px;
+}
+
+footer a
+{
+    display:  inline-block;
+    margin-left:  5%;
+    margin-top: 20px;
+    position: relative;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+
+.categoriastacaño > div, .categoriatortillas > div, .categoriachef > div 
+{
+    background-color: white;
+    width: 400px;
+    text-align: center;
+    border-radius: 5%;
+    padding-bottom: 20px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.categoriastacaño > div:hover, .categoriatortillas > div:hover, .categoriachef > div:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); 
+}
+
+
+.categoriastacaño img, .categoriatortillas img, .categoriachef img {
+    width: 380px;
+    margin-top: 10px;
+    border-radius: 5%;
+    transition: transform 0.3s ease-in-out;
+    
+}
+
+.categoriastacaño > div:hover img, .categoriatortillas > div:hover img, .categoriachef > div:hover img {
+    transform: scale(1.02); }

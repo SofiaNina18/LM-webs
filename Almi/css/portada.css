@@ -1,0 +1,123 @@
+
+main
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+h2
+{
+    color: rgb(133,9,9);
+    position: relative;
+    left: auto;
+    margin-top: 2px;
+    display: black;
+    border-top: solid 10px rgb(0, 65, 243);
+    border-right: dotted 1px rgb(0, 0, 0);
+    border-left: dotted 1px rgb(0, 0, 0);
+    border-bottom: dotted 1px rgb(0, 0, 0);
+    border-radius: 5px;
+    width: 300px; /*Ancho del recuadro*/
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+
+
+}
+/*abrir comentario y cerrar comentario*/
+a
+{
+    display: block;
+}
+
+.juego
+{
+    border: 1px solid black;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 7px;
+    margin-bottom: 5px;
+}
+
+.juego div
+{
+    margin-top: 20px;
+    display: block;
+    border-top: solid 10px red;
+    border-right: dotted 1px red;
+    border-left: dotted 1px red;
+    border-bottom: dotted 1px red;
+    border-radius: 5px;
+    width: 300px; /*Ancho del recuadro*/
+    height: 90px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.categoriajuegos
+{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main img 
+{
+    width: 200px;
+    height: 300px;
+}
+
+nav
+{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #333;
+}
+.MenuNivel1
+{
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+}
+
+.MenuNivel1 li
+{
+    list-style: none;
+    cursor: pointer;
+    padding: 5px;
+    flex:1;
+    text-align: center;
+}
+.MenuNivel1 li:hover /*cuando pasas el raton por encima*/
+{
+    background-color: #ff0000;
+}
+
+.MenuNivel1 li > a
+{
+    text-decoration: none;
+    color: white;
+    font-style: bold;
+    display: block;
+}
+.MenuNivel1 .activo
+{
+    background-color: #f0a6f3;
+}
+
+.MenuNivel1 .activo > a
+{
+    color: black;
+}
+
+
+
+

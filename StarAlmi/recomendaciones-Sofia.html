@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StarAlmi</title>
+    <meta name="description" content="página de una tienda de pasteleria" />
+    <meta name="keywords" content="pasteleria, tarta, pastel,bilbao" />
+    <link rel="stylesheet" href="css/stylesflex.css" />
+</head>
+
+<body>
+    <header>
+        <a href="index.html"> <img src="images/logo.png" id="logo" alt="Logo de la tienda" /> </a>
+        <div>
+            <h1>StarAlmi</h1>
+            <p>Tu tienda preferida</p>
+        </div>
+        <a href="index.html"> <img src="images/raton.png" id="logo2" alt="logo de raton" /> </a>
+
+    </header>
+    <nav> <!--comentar-->
+            <ul class ="MenuNivel1">               
+                <li class="activo">
+                    <a href="index.html">Portada</a>
+                </li> <!--li es para titulo-->
+                <li class = "generos">
+                    <a href="#">Generos</a>
+                        <ul class = "MenuNivel2">
+                            <li class = "back"> Back-End</li>
+                            <li class = " front" > 
+                                Front-End
+                                <ul class = "MenuNivel3">
+                                    <li> CSS </li>
+                                    <li> HTML </li>
+                                    <li> JavaScript </li>
+                                </ul>
+                            </li>
+                            <li>Full-Stack</li>
+                        </ul>
+                </li>                
+                <li><a href="recomendaciones.html">Recomendaciones</a></li>
+            </ul>
+    </nav>
+<link rel="stylesheet" href="css/recomendaciones.css" />
+<main>
+    <h2>Recomendaciones</h2>
+    <table>
+        <thead>
+            <tr> 
+                <th>Nombre</th> 
+                <th>Compañia</th>
+                <th>Argumento</th>
+                <th>Gameplay</th>
+                <th>Precio</th>
+                <th>Comprar</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr> 
+                <td>Witcher 3</td> 
+                <td>CD Projekt </td>
+                <td>El judador controla a Geralt de Rivia</td>
+                <td>
+                    <video controls>  <source src="videos/witcher3.mp4" type="video/mp4">
+                        <source src="videos/witcher3.ogg" type="video/ogg">
+                        Tu navegador no es compatible con el video.
+                    </video>
+                    <iframe src="https://www.youtube.com/embed/juVKSx7qw24?si=vitERJFLrXV0Uw2p" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </td>
+                <td>59.99€</td>
+                <td>
+                    <img src="images/carro.png" alt="Carrito de compra">
+                </td>
+            </tr>
+            <tr> 
+                <td>Cyberpunk</td> <td>CD Projekt</td>
+                <td>Kratos y su hijo Atreus emprenden un viaje para esparcir las cenizas de la madre de Atreus en el pico más alto de los nueve reinos.</td>
+                <td></td> 
+                <td>49.99€</td>
+                <td>
+                    <img src="images/carro.png" alt="Carrito de compra">
+                </td>
+            </tr>
+
+
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4">Total de juegos de la tabla: 2</td>
+                <td>Total precio:94,40€</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td colspan="6"><p><strong>Nota:</strong>los precios aproximados</p></td>
+            </tr>
+        </tfoot>
+    </table>
+</main>    
+    
+    
+    <footer>
+            <a href="#">sobre nosotros</a>:
+            <a href="#">condiciones legales</a>:
+            <a href="#">contacto</a>
+    </footer>
+</body>
+</html>

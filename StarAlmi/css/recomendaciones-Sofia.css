@@ -1,0 +1,20 @@
+
+h2
+{
+    color: black;
+    background-color: lightsalmon;
+    margin: 10px;
+    margin-bottom: 10px;
+    height: 40px;
+    border-bottom: dashed 1 px black;
+    border-top: dashed 1 px black;
+    text-align: center;
+}
+
+table, th, td
+{
+    border: 1px solid black;
+    margin: 10px;
+    padding: 10px;
+    border-collapse: collapse;
+}
